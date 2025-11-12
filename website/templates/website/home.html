@@ -1,0 +1,120 @@
+{% extends 'website/base.html' %}
+
+{% block title %}Ephira Labs - Intelligent Air Quality Monitoring{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="hero">
+    <div class="hero-background"></div>
+    <div class="container">
+        <div class="hero-content">
+            <h1 class="hero-title">
+                The Future of
+                <span class="gradient-text">Patient Care Monitoring</span>
+            </h1>
+            <p class="hero-subtitle">
+                Advanced air quality sensors with intelligent algorithms to enhance patient dignity and caregiver efficiency
+            </p>
+            <div class="hero-buttons">
+                <a href="{% url 'contact' %}" class="btn btn-primary">Join Our Pilot Study</a>
+                <a href="{% url 'about' %}" class="btn btn-secondary">Learn More</a>
+            </div>
+        </div>
+    </div>
+    <div class="scroll-indicator">
+        <div class="scroll-arrow"></div>
+    </div>
+</section>
+
+<!-- Features Section -->
+<section class="features">
+    <div class="container">
+        <h2 class="section-title">Revolutionary Technology</h2>
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 2v20M2 12h20"/>
+                    </svg>
+                </div>
+                <h3 class="feature-title">Real-Time Detection</h3>
+                <p class="feature-description">Advanced chemical sensors detect changes in air quality instantly, providing immediate alerts to caregivers.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+                        <path d="M9 3v18M3 9h18M3 15h18M15 3v18"/>
+                    </svg>
+                </div>
+                <h3 class="feature-title">AI-Powered Algorithms</h3>
+                <p class="feature-description">Machine learning algorithms accurately determine patient needs while minimizing false positives.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                        <polyline points="22 4 12 14.01 9 11.01"/>
+                    </svg>
+                </div>
+                <h3 class="feature-title">Enhanced Dignity</h3>
+                <p class="feature-description">Preserve patient dignity by reducing unnecessary room entries and enabling proactive care.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Product Showcase -->
+<section class="product-showcase">
+    <div class="container">
+        <div class="showcase-grid">
+            <div class="showcase-image">
+                <div class="device-mockup">
+                    <div class="device-screen">
+                        <div class="sensor-visualization">
+                            <div class="pulse-ring"></div>
+                            <div class="sensor-core"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="showcase-content">
+                <h2 class="showcase-title">The Ephira Air Quality Sensor</h2>
+                <p class="showcase-description">
+                    Our flagship device combines cutting-edge chemical detection technology with sophisticated AI algorithms to revolutionize patient care monitoring.
+                </p>
+                <ul class="showcase-features">
+                    <li>
+                        <span class="check-icon">✓</span>
+                        Non-invasive monitoring technology
+                    </li>
+                    <li>
+                        <span class="check-icon">✓</span>
+                        Wireless connectivity for seamless integration
+                    </li>
+                    <li>
+                        <span class="check-icon">✓</span>
+                        HIPAA-compliant data security
+                    </li>
+                    <li>
+                        <span class="check-icon">✓</span>
+                        Easy installation and setup
+                    </li>
+                </ul>
+                <a href="{% url 'shop' %}" class="btn btn-primary">View Product Details</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA Section -->
+<section class="cta-section">
+    <div class="container">
+        <div class="cta-content">
+            <h2 class="cta-title">Ready to Transform Patient Care?</h2>
+            <p class="cta-description">Join our pilot study and be among the first to experience the future of healthcare monitoring.</p>
+            <a href="{% url 'contact' %}" class="btn btn-light">Apply for Pilot Study</a>
+        </div>
+    </div>
+</section>
+{% endblock %}

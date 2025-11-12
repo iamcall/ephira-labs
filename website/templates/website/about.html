@@ -1,0 +1,126 @@
+{% extends 'website/base.html' %}
+
+{% block title %}About Ephira Labs - Our Mission{% endblock %}
+
+{% block content %}
+<!-- Page Header -->
+<section class="page-header">
+    <div class="container">
+        <h1 class="page-title">About <span class="gradient-text">Ephira Labs</span></h1>
+        <p class="page-subtitle">Pioneering the future of patient care through innovative technology</p>
+    </div>
+</section>
+
+<!-- Mission Section -->
+<section class="content-section">
+    <div class="container">
+        <div class="content-grid">
+            <div class="content-text">
+                <h2 class="section-heading">Our Mission</h2>
+                <p class="text-content">
+                    At Ephira Labs, we believe that every patient deserves dignity and every caregiver deserves the tools to provide exceptional care. Our mission is to revolutionize healthcare monitoring through innovative air quality sensing technology.
+                </p>
+                <p class="text-content">
+                    Founded by a team of healthcare professionals and engineers, we recognized a critical gap in patient monitoring systems. Traditional methods often compromise patient dignity or create unnecessary workload for caregivers.
+                </p>
+            </div>
+            <div class="content-visual">
+                <div class="visual-card">
+                    <div class="stat-number">98%</div>
+                    <div class="stat-label">Detection Accuracy</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Values Section -->
+<section class="values-section">
+    <div class="container">
+        <h2 class="section-title">Our Values</h2>
+        <div class="values-grid">
+            <div class="value-card">
+                <h3 class="value-title">Patient Dignity</h3>
+                <p class="value-description">We prioritize solutions that preserve and enhance patient dignity in all care settings.</p>
+            </div>
+            <div class="value-card">
+                <h3 class="value-title">Innovation</h3>
+                <p class="value-description">We continuously push the boundaries of what's possible in healthcare technology.</p>
+            </div>
+            <div class="value-card">
+                <h3 class="value-title">Reliability</h3>
+                <p class="value-description">Our systems are built to the highest standards of accuracy and dependability.</p>
+            </div>
+            <div class="value-card">
+                <h3 class="value-title">Compassion</h3>
+                <p class="value-description">Every feature we develop is guided by empathy for patients and caregivers.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Technology Section -->
+<section class="tech-section">
+    <div class="container">
+        <div class="tech-content">
+            <h2 class="section-heading">Our Technology</h2>
+            <p class="text-content">
+                The Ephira Air Quality Sensor uses advanced chemical detection technology combined with proprietary machine learning algorithms. Our system can detect specific volatile organic compounds (VOCs) associated with bowel movements, providing caregivers with timely, accurate alerts.
+            </p>
+            <div class="tech-features">
+                <div class="tech-feature">
+                    <h4 class="tech-feature-title">Advanced Sensors</h4>
+                    <p class="tech-feature-text">Multi-array chemical sensors detect minute changes in air composition</p>
+                </div>
+                <div class="tech-feature">
+                    <h4 class="tech-feature-title">AI Processing</h4>
+                    <p class="tech-feature-text">Neural networks trained on thousands of data points ensure accuracy</p>
+                </div>
+                <div class="tech-feature">
+                    <h4 class="tech-feature-title">Real-Time Alerts</h4>
+                    <p class="tech-feature-text">Instant notifications delivered to caregiver devices via secure wireless connection</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Team Section -->
+<section class="team-section">
+    <div class="container">
+        <h2 class="section-title">Leadership Team</h2>
+        <p class="section-description">Our multidisciplinary team brings together expertise in healthcare, engineering, and data science.</p>
+        <div class="team-grid">
+            <div class="team-member">
+                <div class="member-avatar"></div>
+                <h3 class="member-name">Dr. Sarah Chen</h3>
+                <p class="member-role">CEO & Co-Founder</p>
+                <p class="member-bio">Former ICU nurse with 15 years of experience in patient care</p>
+            </div>
+            <div class="team-member">
+                <div class="member-avatar"></div>
+                <h3 class="member-name">Michael Rodriguez</h3>
+                <p class="member-role">CTO & Co-Founder</p>
+                <p class="member-bio">IoT expert with background in medical device development</p>
+            </div>
+            <div class="team-member">
+                <div class="member-avatar"></div>
+                <h3 class="member-name">Dr. James Patterson</h3>
+                <p class="member-role">Chief Science Officer</p>
+                <p class="member-bio">PhD in Chemical Engineering with focus on gas sensors</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA Section -->
+<section class="cta-section">
+    <div class="container">
+        <div class="cta-content">
+            <h2 class="cta-title">Join Us in Revolutionizing Healthcare</h2>
+            <p class="cta-description">Be part of our pilot study and help shape the future of patient care.</p>
+            <a href="{% url 'contact' %}" class="btn btn-light">Get Involved</a>
+        </div>
+    </div>
+</section>
+{% endblock %}
